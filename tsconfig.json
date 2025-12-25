@@ -1,0 +1,34 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",  //编译的目标版本是ES2017
+    "lib": ["dom", "dom.iterable", "esnext"], //引入内置库
+    "allowJs": true,  //允许编译JavaScript文件
+    "skipLibCheck": true,  //跳过库文件的类型检查
+    "strict": true,  //启用所有严格类型检查选项
+    "noEmit": true,  //不生成输出文件
+    "esModuleInterop": true, //能正确处理CommonJs模块
+    "module": "esnext",    //输出的模块是ESModule
+    "moduleResolution": "bundler", //使用最新的模块解析策略
+    "resolveJsonModule": true,  //允许导入JSON模块
+    "isolatedModules": true,   //每个文件作为单独的模块进行编译
+    "jsx": "react-jsx",    //使用新的JSX转换
+    "incremental": true,   //启用增量编译以提高后续编译速度
+    "plugins": [
+      {
+        "name": "next"
+      }  //使用Next.js的TypeScript插件
+    ],
+    "paths": {
+      "@/*": ["./src/*"]  // 设置路径别名
+    }
+  },
+  "include": [          //包含的文件
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts",
+    "**/*.mts"
+  ],
+  "exclude": ["node_modules"]  // 排除的文件夹
+}
